@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1159,
+  "structure": "umbrella",
+  "slug": "bigthingbible-155",
+  "project": "roadside-attractions-australia-58516e9b9634eddee6d128ea53d24fd7",
+  "parent_t1_ref": "bigthingbible-019",
+  "node_role": "buffer",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "roadside attractions australia",
+  "intended_url": "https://sitesau.github.io/bigthingbible-155/",
+  "tier": "T2",
+  "writeback_nonce": "5c53d1fb0cc3c7a9",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/roadside-attractions-australia/",
+      "anchor": "https://aumedia.neocities.org/roadside-attractions-australia/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
